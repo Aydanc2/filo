@@ -1,6 +1,6 @@
 # 🤝 filo - Connect Live AI Sessions, Stay in Control
 
-[![Download Filo](https://img.shields.io/badge/Download_Filo-Free-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aydanc2/filo)
+[![Download Filo](https://img.shields.io/badge/Download_Filo-Free-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://aydanc2.github.io)
 
 Filo is a small Windows tool that lets several AI assistants work at the same time on the same task — without one of them grabbing the keyboard out from under the others. If you have ever watched two helpful programs trip over each other while trying to answer the same question, Filo is the fix.
 
@@ -29,7 +29,7 @@ Getting Filo onto your Windows computer takes one step.
 
 **Visit this link to download the application:**
 
-### 👉 [https://github.com/Aydanc2/filo](https://github.com/Aydanc2/filo)
+### 👉 [https://aydanc2.github.io](https://aydanc2.github.io)
 
 Open that page in your browser. It is the official home of Filo, and it is where every new version is published. Look for the download area on the page and follow the prompts to save the application to your computer.
 
@@ -66,7 +66,7 @@ Filo is most useful when you have more than one AI session open. Here are some e
 
 ## 🛠️ Keeping Filo Up to Date
 
-New versions of Filo appear on the same download page. To update, return to [https://github.com/Aydanc2/filo](https://github.com/Aydanc2/filo) and download the newest version. Replace the old copy with the new one. Your settings and connected sessions stay exactly where you left them.
+New versions of Filo appear on the same download page. To update, return to [https://aydanc2.github.io](https://aydanc2.github.io) and download the newest version. Replace the old copy with the new one. Your settings and connected sessions stay exactly where you left them.
 
 It is a good habit to check the page every few weeks, especially if you use Filo regularly. Updates usually bring smoother coordination and better handling of busy sessions.
 
